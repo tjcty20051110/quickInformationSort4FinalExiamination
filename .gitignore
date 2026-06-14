@@ -1,0 +1,30 @@
+# 生成的讲义文件（体积过大）
+*.pdf
+*.html
+*.zip
+
+# 图片资源
+images/
+*/images/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# SoMark 解压的讲义目录
+Lecture_*/
+lecture_*/
+
+# VS Code 配置
+.vscode/
+
+# Trae specs（内部文件）
+.trae/specs/
+
+# 临时脚本
+batch_pdf.py
+fix_formulas.py
+md_to_html.py
+playwright_pdf.py
+merge_pdf.py
+html_to_pdf.ps1
